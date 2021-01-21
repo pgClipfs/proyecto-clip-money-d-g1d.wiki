@@ -1,4 +1,4 @@
-**Retrospective 9/1, Grupo 1D CLIP 2020**
+**Retrospective 9/01 y 11/01,2021 Grupo 1D CLIP**
 
 Posibilidades de Mejora en UX/UI: Ver lo realizado por la competencia que está a nuestro alcance y tomar ideas de allí.
 
